@@ -24,9 +24,9 @@ A dificuldade está nos dados. O GPS tem ruído. Parte dos veículos não inform
 
 ## O desafio
 
-A proposta é desenvolver, em seis horas e meia, um protótipo com agentes de IA que responda em tempo real: **quando o próximo ônibus chega, o que saiu do planejado e o que vale avisar ao passageiro**.
+Em seis horas e meia, construam um produto com agentes de IA que use os dados da Prefeitura para resolver um problema de mobilidade no Rio. **O time escolhe o problema, o usuário e o formato da solução.**
 
-São três níveis. Faça na ordem. Cada um traz a meta que a Prefeitura publicou.
+Para quem quiser explorar o monitor proposto pela Prefeitura, a tabela traz três funcionalidades e suas metas de referência. Cada time pode explorar qualquer uma delas ou seguir outro caminho.
 
 | Nível | O que construir | Meta da Prefeitura |
 | --- | --- | --- |
@@ -34,25 +34,25 @@ São três níveis. Faça na ordem. Cada um traz a meta que a Prefeitura publico
 | 2. Detector de eventos | Atraso, viagem que não saiu, mudança de itinerário, comboio e buraco de intervalo, cada um gravado com hora, linha, veículo e evidência | Alerta disponível em até 2 minutos |
 | 3. Agente de triagem | Um segundo modelo avalia cada alerta, dá o grau de confiança e sugere se vale avisar o público e com que texto. Um operador aceita, rejeita ou ajusta, e a decisão fica registrada. | 85% de concordância entre a IA e o operador |
 
-**Bônus.** Publicar o resultado como feed GTFS-realtime, com Trip Updates, Vehicle Positions e Service Alerts.
+**Opção para quem desenvolver o monitor.** Publicar o resultado como feed GTFS-realtime, com Trip Updates, Vehicle Positions e Service Alerts.
 
 ## O que conta como entrega
 
-**Produto para testar.** Escolha para quem você está construindo. Por exemplo, um passageiro escolhe a linha e o ponto e consulta a previsão de chegada no horário simulado. Se o foco for a operação, o jurado pode examinar um alerta e decidir se ele merece um aviso. Se usar os dados fornecidos em um replay, deixe visível o horário simulado. A precisão das previsões é medida nos CSVs dos dois casos.
+**Produto para testar.** Escolha para quem você está construindo. Por exemplo, um passageiro escolhe a linha e o ponto e consulta a previsão de chegada no horário simulado. Se o foco for a operação, o jurado pode examinar um alerta e decidir se ele merece um aviso. Se usar os dados fornecidos em um replay, deixe visível o horário simulado. Todos os projetos concorrem pelos mesmos seis critérios. Quem trabalhar com previsão de chegada pode usar os CSVs para demonstrar a precisão.
 
 | Item | Obrigatório | Arquivo | Como é avaliado |
 | --- | --- | --- | --- |
 | Produto publicado | Sim | Link do deploy e exemplo de uso no README | O jurado testa o fluxo no próprio computador e aplica a rubrica de Produto |
-| Previsões do caso adicional | Sim | `previsoes-caso-adicional.csv` | Nota calculada pelo script, com as chegadas que ficam com os jurados |
-| Previsões do caso principal | Sim. Pedido em branco conta como erro. | `previsoes-caso-principal.csv` | Idem |
-| Eventos detectados (Nível 2) | Não, mas pesa | `eventos.csv`, no formato de [modelo-eventos.csv](referencias/modelo-eventos.csv) | Os jurados leem a evidência de cada evento. Não existe gabarito de eventos. |
-| Decisões de triagem (Nível 3) | Não, mas pesa | `decisoes.csv`, no formato de [modelo-decisoes.csv](referencias/modelo-decisoes.csv) | Os jurados conferem que houve uma pessoa decidindo e que a decisão ficou registrada |
+| Previsões do caso adicional | Opcional | `previsoes-caso-adicional.csv` | Nota calculada pelo script, com as chegadas que ficam com os jurados |
+| Previsões do caso principal | Opcional | `previsoes-caso-principal.csv` | Idem |
+| Eventos detectados (Nível 2) | Opcional | `eventos.csv`, no formato de [modelo-eventos.csv](referencias/modelo-eventos.csv) | Os jurados leem a evidência de cada evento. Não existe gabarito de eventos. |
+| Decisões de triagem (Nível 3) | Opcional | `decisoes.csv`, no formato de [modelo-decisoes.csv](referencias/modelo-decisoes.csv) | Os jurados conferem que houve uma pessoa decidindo e que a decisão ficou registrada |
 | Código e README do time | Sim | No repositório do time | Regras do [README geral](../README.md) |
 
 Perguntas que costumam aparecer.
 
 - **Preciso de dados ao vivo?** Não. Vale rodar em cima dos arquivos desta pasta, simulando o tempo passando. A API ao vivo é opcional e serve para a demo.
-- **Posso focar só no Nível 1?** Sim. Disponibilize a previsão no deploy e entregue os CSVs dos dois casos. Mas a rubrica dá 20 pontos para Fluxo Agêntico, e uma entrega sem agente no fluxo pontua pouco ali.
+- **Posso focar só no Nível 1?** Sim. Disponibilize a previsão no deploy. Os CSVs são opcionais. Mas a rubrica dá 20 pontos para Fluxo Agêntico, e uma entrega sem agente no fluxo pontua pouco ali.
 - **Quem é o operador do Nível 3?** Uma pessoa do time.
 - **O que é "modelo diferente" na triagem?** A Prefeitura pede que quem avalia o alerta não seja o mesmo modelo que gerou o evento. Vale outro modelo, outro fornecedor ou um detector por regras com um modelo de linguagem na triagem. Registre em cada linha qual foi usado. O mesmo modelo com outro prompt não atende ao pedido, e o time deve dizer isso no README.
 - **Evento é fato?** Não. Os dados não trazem viagens canceladas nem desvios confirmados pela SMTR. Tudo o que o detector encontra é um candidato, e deve vir com evidência e grau de confiança.
