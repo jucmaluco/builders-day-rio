@@ -24,7 +24,7 @@ Sábado, 28 de novembro de 2026.
 
 ## Trilha 1. Prefeitura do Rio
 
-**Monitor Inteligente da Mobilidade.** [Explicação do desafio e dataset](mobilidade/README.md): cinco linhas resolvidas, dois acervos para trabalhar, GTFS planejado, modelo de previsões e scripts de medição.
+**Monitor Inteligente da Mobilidade.** Usem os dados da Prefeitura para resolver um problema de mobilidade no Rio. O time escolhe o problema, o usuário e o formato da solução. [Explicação do desafio e dataset](mobilidade/README.md): cinco linhas resolvidas, dois acervos para trabalhar, GTFS planejado, modelo de previsões e scripts de medição.
 
 ## Trilha 2. Aberta
 
@@ -102,7 +102,7 @@ Use o tempo para mostrar a dor que o projeto resolve, demonstrar o protótipo ao
 
 _Total:_ 100 pontos. Cada critério é pontuado de 1 a 5 e ajustado pelo peso correspondente.
 
-**Quem é o usuário em cada trilha.** Na trilha Prefeitura do Rio é o cidadão e o servidor que opera o serviço. Na trilha Aberta é quem o time nomeou no README.
+**Quem é o usuário em cada trilha.** Na trilha Prefeitura do Rio, o time escolhe quem enfrenta o problema de mobilidade. Na trilha Aberta é quem o time nomeou no README.
 
 ## Rubrica 1 a 5
 
