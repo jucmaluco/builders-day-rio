@@ -10,7 +10,8 @@ Para conferir um arquivo, rode `sha256sum caminho/do/arquivo` (Linux) ou `shasum
 | `CHEGADAS.md` | 3 kB | `d1b27f89f27b72fd4b4ef49735df0218b2eeab4f8d09d5ffe4503da8dd58e5b1` |
 | `DADOS.md` | 5 kB | `8946da1899f4dfd31f4707d8495b6be38ac96523cd29054a95dd14742010c2c9` |
 | `GLOSSARIO.md` | 3 kB | `32bc20ca0a0842359bdbefc0b5f098740d2093031508e384eb1bbf432b29309c` |
-| `README.md` | 19 kB | `496b548d249e09167ef8b949cc618066bc659829e0aed32e09ee249ed82293bd` |
+| `MONITOR.md` | 17 kB | `170c6bd0924750132172437b0fccadbd8a12049849a709b537b8c23686394598` |
+| `README.md` | 3 kB | `2958cf680b1a42ad7d9e0331c7588c9df2912604cd681349477eb8aea24803c1` |
 | `caso-adicional/gps.jsonl.gz` | 111 kB | `a8e1118806f0ef05c745d075761095a2ced7de34ba53dc02a01c65be67b519ab` |
 | `caso-adicional/pedidos-de-previsao.csv` | 16 kB | `19e15bc349c3f2e298c9bb4a16c72bf04ce5cf85377a4c86866babc672b60b20` |
 | `caso-principal/gps-sabado-a.jsonl.xz` | 12,0 MB | `8c0655dfe841b02d2eff0080bbbe4c4cb4798f4ad46de1b06fc9737a16de0aef` |
