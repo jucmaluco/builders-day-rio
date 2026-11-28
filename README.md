@@ -15,10 +15,11 @@ Sábado, 28 de novembro de 2026.
 | 10h | Formação de times para quem quiser e início dos projetos com mentoria |
 | 12h | Almoço |
 | 13h | Retomada da mentoria |
-| **17h30** | **Prazo para enviar pelo [formulário de entrega](https://docs.google.com/forms/d/e/1FAIpQLSdBs-RZyUduOSETvLcDPThAwruipFZmi1lCkE7s1FHh0KYNcQ/viewform?usp=publish-editor) os links do repositório público e do projeto no ar** |
-| 18h30 | Os cinco finalistas apresentam os projetos e respondem às perguntas do júri |
-| 19h30 | Premiação e encerramento |
-| 20h às 22h | Happy hour |
+| **18h** | **Prazo para enviar pelo [formulário de entrega](https://docs.google.com/forms/d/e/1FAIpQLSdBs-RZyUduOSETvLcDPThAwruipFZmi1lCkE7s1FHh0KYNcQ/viewform?usp=publish-editor) os links do repositório público e do projeto no ar** |
+| 18h30 | Apresentação de João Antonio Guarnieri |
+| 19h | O júri anuncia os cinco finalistas e os pitches começam em seguida |
+| 20h | O júri se reúne para escolher os três vencedores |
+| 20h15 | Premiação e início do happy hour |
 
 # 🎯 As trilhas
 
@@ -35,9 +36,9 @@ Traga o seu problema, de qualquer setor. Precisa ser um projeto novo, com um age
 1. **O projeto começa no evento.** O repositório é criado e o primeiro commit é feito depois das 10h do dia 28/11. Projetos com evidência de desenvolvimento anterior serão desclassificados. Bibliotecas, frameworks, APIs e modelos preexistentes podem ser usados. A lógica do projeto é construída no dia.
 2. **Projeto inédito.** Nada que já tenha sido apresentado em outro hackathon, aceleradora ou demo day.
 3. **Uma entrega por time.** Times de até 4 pessoas. Cada time entrega um único projeto, enviando os links do repositório e do deploy pelo [formulário de entrega](https://docs.google.com/forms/d/e/1FAIpQLSdBs-RZyUduOSETvLcDPThAwruipFZmi1lCkE7s1FHh0KYNcQ/viewform?usp=publish-editor). Entregas progressivas são aceitas e vale a versão mais recente até o prazo.
-4. **Prazo final: 17h30.** Entregas depois desse horário serão desconsideradas.
+4. **Prazo final: 18h.** Entregas depois desse horário serão desconsideradas.
 5. **Repositório público no GitHub.** Os jurados precisam revisar o código e o histórico de commits. Você pode tornar o repositório privado depois do encerramento.
-6. **Deploy obrigatório em todas as trilhas.** Até as 17h30, entregue o link do produto em funcionamento. O formato fica a critério do time: pode ser uma central de operações, um serviço, uma API, um bot ou outra solução adequada ao usuário. Uma pessoa de fora do time precisa conseguir testar o fluxo principal no próprio computador, sem ajuda da equipe. Mantenha o deploy acessível até o fim da avaliação. Entrega sem deploy funcional, inclusive se rodar apenas em `localhost`, desclassifica o time. Resultado fixo no código apresentado como se fosse ao vivo também desclassifica.
+6. **Deploy obrigatório em todas as trilhas.** Até as 18h, entregue o link do produto em funcionamento. O formato fica a critério do time: pode ser uma central de operações, um serviço, uma API, um bot ou outra solução adequada ao usuário. Uma pessoa de fora do time precisa conseguir testar o fluxo principal no próprio computador, sem ajuda da equipe. Mantenha o deploy acessível até o fim da avaliação. Entrega sem deploy funcional, inclusive se rodar apenas em `localhost`, desclassifica o time. Resultado fixo no código apresentado como se fosse ao vivo também desclassifica.
 7. **Ferramentas de IA liberadas.** Use o que quiser para programar.
 8. **Um só pódio.** As duas trilhas disputam o mesmo 1º, 2º e 3º lugar, com os mesmos critérios e os mesmos jurados.
 
@@ -81,7 +82,7 @@ Além das regras acima:
 
 # 🎤 Finalistas e apresentações
 
-Os jurados testam o fluxo indicado no deploy e avaliam os repositórios das equipes elegíveis e selecionam **cinco times finalistas**. As apresentações começam às **18h30**. Cada finalista tem **6 minutos** para mostrar o produto e, em seguida, responde às perguntas do júri.
+Os jurados testam o fluxo indicado no deploy e avaliam os repositórios das equipes elegíveis e selecionam **cinco times finalistas**. Às **19h**, o júri anuncia os cinco finalistas e os pitches começam em seguida. Cada finalista tem **6 minutos** para mostrar o produto e, em seguida, responde às perguntas do júri.
 
 Use o tempo para mostrar a dor que o projeto resolve, demonstrar o protótipo ao vivo e ser honesto sobre o que está pronto hoje e o que viria em seguida. **Não será possível estourar o tempo:** aos 6 minutos, a apresentação é encerrada.
 
