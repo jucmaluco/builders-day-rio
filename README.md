@@ -22,8 +22,6 @@ Sábado, 28 de novembro de 2026.
 
 # 🎯 As trilhas
 
-Cada time deve escolher **uma única trilha até as 11h**. Na entrega, indiquem a trilha escolhida no formulário. Cada time envia um projeto, e as duas trilhas concorrem ao mesmo pódio.
-
 ## Trilha 1. Prefeitura do Rio
 
 **Monitor Inteligente da Mobilidade.** [Explicação do desafio e dataset](mobilidade/README.md): cinco linhas resolvidas, dois acervos para trabalhar, GTFS planejado, modelo de previsões e scripts de medição.
