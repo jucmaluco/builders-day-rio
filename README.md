@@ -13,7 +13,6 @@ Sábado, 28 de novembro de 2026.
 | 9h | Credenciamento e café |
 | 9h30 | Abertura e apresentação dos desafios |
 | 10h | Formação de times para quem quiser e início dos projetos com mentoria |
-| 11h | Prazo para cada time escolher uma única trilha |
 | 12h | Almoço |
 | 13h | Retomada da mentoria |
 | **17h30** | **Prazo para enviar pelo [formulário de entrega](https://docs.google.com/forms/d/e/1FAIpQLSdBs-RZyUduOSETvLcDPThAwruipFZmi1lCkE7s1FHh0KYNcQ/viewform?usp=publish-editor) os links do repositório público e do projeto no ar** |
