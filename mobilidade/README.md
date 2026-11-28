@@ -24,7 +24,7 @@ A dificuldade está nos dados. O GPS tem ruído. Parte dos veículos não inform
 
 ## O desafio
 
-Em seis horas e meia, construam um produto com agentes de IA que use os dados da Prefeitura para resolver um problema de mobilidade no Rio. **O time escolhe o problema, o usuário e o formato da solução.**
+Até as 18h, construam um produto com agentes de IA que use os dados da Prefeitura para resolver um problema de mobilidade no Rio. **O time escolhe o problema, o usuário e o formato da solução.**
 
 Para quem quiser explorar o monitor proposto pela Prefeitura, a tabela traz três funcionalidades e suas metas de referência. Cada time pode explorar qualquer uma delas ou seguir outro caminho.
 
@@ -112,7 +112,7 @@ No caso principal o GPS fica em `gps-sabado-a.jsonl.xz` e `gps-sabado-b.jsonl.xz
 
 **Dois números de referência no caso principal.** A linha de base faz 41,4%. Uma regra de bolso que nem olha o GPS, 1,3 minuto por ponto à frente, faz 46,0%. Um protótipo que não passa de 46% ainda não está usando os dados.
 
-O caso principal tem 1,8 milhão de registros. O volume é parte do desafio. Não pressuponha que o arquivo caiba em uma chamada ao modelo. Cabe à equipe decidir o que o agente lê, o que o código calcula e como os dois se dividem dentro das seis horas e meia.
+O caso principal tem 1,8 milhão de registros. O volume é parte do desafio. Não pressuponha que o arquivo caiba em uma chamada ao modelo. Cabe à equipe decidir o que o agente lê, o que o código calcula e como os dois se dividem até o prazo de entrega.
 
 ## Histórico para treinar
 
